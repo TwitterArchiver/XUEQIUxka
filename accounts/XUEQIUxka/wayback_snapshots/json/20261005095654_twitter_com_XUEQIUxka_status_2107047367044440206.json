@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1368897611672018953",
+    "conversation_id": "2107046428464087216",
+    "created_at": "2026-10-05T09:56:54.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T10:56:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107047367044440206"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2024424705026117634",
+          "start": 0,
+          "username": "cavityuk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107047367044440206",
+    "in_reply_to_user_id": "2024424705026117634",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107046428464087216",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cavityuk 想吃板栗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2107046274725982208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT27bFpaMAAXGVC.jpg",
+        "width": 1080
+      },
+      {
+        "height": 540,
+        "media_key": "3_2107046295118696448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT27cRnaUAANDD5.jpg",
+        "width": 960
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2107046312982261761",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT27dUKasAEcc80.jpg",
+        "width": 3072
+      },
+      {
+        "height": 926,
+        "media_key": "3_2107046402824265728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT27ii2a4AAl_UQ.jpg",
+        "width": 1095
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1368897611672018953",
+        "conversation_id": "2107046428464087216",
+        "created_at": "2026-10-05T09:56:54.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T10:56:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107047367044440206"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2024424705026117634",
+              "start": 0,
+              "username": "cavityuk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107047367044440206",
+        "in_reply_to_user_id": "2024424705026117634",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107046428464087216",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cavityuk 想吃板栗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107046274725982208",
+            "3_2107046295118696448",
+            "3_2107046312982261761",
+            "3_2107046402824265728"
+          ]
+        },
+        "author_id": "2024424705026117634",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2107046428464087216",
+        "created_at": "2026-10-05T09:53:10.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T10:53:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107046428464087216"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qTBNXl9naq",
+              "end": 26,
+              "expanded_url": "https://x.com/cavityuk/status/2107046428464087216/photo/1",
+              "media_key": "3_2107046274725982208",
+              "start": 3,
+              "url": "https://t.co/qTBNXl9naq"
+            },
+            {
+              "display_url": "pic.x.com/qTBNXl9naq",
+              "end": 26,
+              "expanded_url": "https://x.com/cavityuk/status/2107046428464087216/photo/1",
+              "media_key": "3_2107046295118696448",
+              "start": 3,
+              "url": "https://t.co/qTBNXl9naq"
+            },
+            {
+              "display_url": "pic.x.com/qTBNXl9naq",
+              "end": 26,
+              "expanded_url": "https://x.com/cavityuk/status/2107046428464087216/photo/1",
+              "media_key": "3_2107046312982261761",
+              "start": 3,
+              "url": "https://t.co/qTBNXl9naq"
+            },
+            {
+              "display_url": "pic.x.com/qTBNXl9naq",
+              "end": 26,
+              "expanded_url": "https://x.com/cavityuk/status/2107046428464087216/photo/1",
+              "media_key": "3_2107046402824265728",
+              "start": 3,
+              "url": "https://t.co/qTBNXl9naq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107046428464087216",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2107046274725982208"
+          },
+          {
+            "media_key": "3_2107046295118696448"
+          },
+          {
+            "media_key": "3_2107046312982261761"
+          },
+          {
+            "media_key": "3_2107046402824265728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🍎🌰 https://t.co/qTBNXl9naq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2107047367044440206",
+        "name": "雪秋",
+        "pinned_tweet_id": "1794216825783566349",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10009,
+          "following_count": 2321,
+          "like_count": 33602,
+          "listed_count": 27,
+          "media_count": 2163,
+          "tweet_count": 6639
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-19T10:04:05.000Z",
+        "description": "ciallo～՞˶˃ ᵕ ˂˶՞这里是屿谙(也是cavityuk！‖素散架的高中生……‖2010.8 ♍‖ENTP🧩‖泛性恋🩷💛🩵‖🏳️‍🌈LGBTQ+友好‖找不到我就是在画画画🎨……（绝不是在学习‖💓女朋友❤️：@qusuunmd 💓‖ ⚠️我是好孩子不约不卖！不约不卖！不约不卖！不要来找我！！！！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 116,
+                "start": 107,
+                "username": "qusuunmd"
+              }
+            ]
+          }
+        },
+        "id": "2024424705026117634",
+        "is_identity_verified": false,
+        "location": "水族馆🐟",
+        "most_recent_tweet_id": "2107046674841718872",
+        "name": "屿谙想喝氵",
+        "pinned_tweet_id": "2067197815055684015",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024424705026117634/1774764896",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024424842578317313/CtJuVDll_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 184,
+          "following_count": 47,
+          "like_count": 1077,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 392
+        },
+        "url": "",
+        "username": "cavityuk",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1368897611672018953",
+    "conversation_id": "2106635176792965499",
+    "created_at": "2026-10-05T10:00:08.000Z",
+    "display_text_range": [
+      12,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T11:00:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107048184036130873"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1968871156108480512",
+          "start": 0,
+          "username": "WEEXAILabs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107048184036130873",
+    "in_reply_to_user_id": "1968871156108480512",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106978970445242757",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@WEEXAILabs V我个会员(bushi)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1368897611672018953",
+        "conversation_id": "2106635176792965499",
+        "created_at": "2026-10-05T10:00:08.000Z",
+        "display_text_range": [
+          12,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T11:00:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107048184036130873"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1968871156108480512",
+              "start": 0,
+              "username": "WEEXAILabs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107048184036130873",
+        "in_reply_to_user_id": "1968871156108480512",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106978970445242757",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WEEXAILabs V我个会员(bushi)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1968871156108480512",
+        "conversation_id": "2106635176792965499",
+        "created_at": "2026-10-05T05:25:06.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T06:25:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106978970445242757"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1368897611672018953",
+              "start": 0,
+              "username": "XUEQIUxka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106978970445242757",
+        "in_reply_to_user_id": "1368897611672018953",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1512,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106635176792965499",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XUEQIUxka 难绷"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2107048184036130873",
+        "name": "雪秋",
+        "pinned_tweet_id": "1794216825783566349",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10009,
+          "following_count": 2321,
+          "like_count": 33602,
+          "listed_count": 27,
+          "media_count": 2163,
+          "tweet_count": 6640
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2063901560493821952/iaFZSBFK_bigger.jpg",
+          "description": "WEEX中文 | 做合约，来WEEX",
+          "url": "https://twitter.com/WeexCn",
+          "user_id": [
+            "1872904921970032640"
+          ]
+        },
+        "created_at": "2025-09-19T02:54:18.000Z",
+        "description": "@WEEX_Official 官方 AI x Crypto 实验室｜#WEEXAI黑客松：让 AI 接管交易，让你接管未来",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 44,
+                "start": 34,
+                "tag": "WEEXAI黑客松"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 14,
+                "start": 0,
+                "username": "WEEX_Official"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/weexch",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/weexch",
+                "start": 0,
+                "url": "https://t.co/j8Ci62lU3z"
+              }
+            ]
+          }
+        },
+        "id": "1968871156108480512",
+        "is_identity_verified": false,
+        "location": "Dubai, United Arab Emirates",
+        "most_recent_tweet_id": "2107034589613191675",
+        "name": "WEEX AI Labs",
+        "pinned_tweet_id": "2084851894867120412",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1968871156108480512/1786088699",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2030948878552641536/hG90WZY2_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6280,
+          "following_count": 2437,
+          "like_count": 26320,
+          "listed_count": 22,
+          "media_count": 496,
+          "tweet_count": 11416
+        },
+        "url": "https://t.co/j8Ci62lU3z",
+        "username": "WEEXAILabs",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

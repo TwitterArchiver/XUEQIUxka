@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126014895837573121"
+      ],
+      "media_source_tweet_id": [
+        "2126029974071386169"
+      ]
+    },
+    "author_id": "1368897611672018953",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2126121148307935516",
+    "created_at": "2026-11-27T01:09:17.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T02:09:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126121148307935516"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1559966903069601793",
+          "start": 3,
+          "username": "Starxi114514"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/THuivIEgW0",
+          "end": 52,
+          "expanded_url": "https://x.com/Starxi114514/status/2126029974071386169/photo/1",
+          "media_key": "3_2126014895837573121",
+          "start": 29,
+          "url": "https://t.co/THuivIEgW0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126121148307935516",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126014895837573121"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126029974071386169",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Starxi114514: 是故意的还是不小心（ https://t.co/THuivIEgW0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 518,
+        "media_key": "3_2126014895837573121",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYEfSJ2WcAEqOkO.jpg",
+        "width": 690
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126014895837573121"
+          ],
+          "media_source_tweet_id": [
+            "2126029974071386169"
+          ]
+        },
+        "author_id": "1368897611672018953",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2126121148307935516",
+        "created_at": "2026-11-27T01:09:17.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T02:09:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126121148307935516"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1559966903069601793",
+              "start": 3,
+              "username": "Starxi114514"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/THuivIEgW0",
+              "end": 52,
+              "expanded_url": "https://x.com/Starxi114514/status/2126029974071386169/photo/1",
+              "media_key": "3_2126014895837573121",
+              "start": 29,
+              "url": "https://t.co/THuivIEgW0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126121148307935516",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126014895837573121"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126029974071386169",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Starxi114514: 是故意的还是不小心（ https://t.co/THuivIEgW0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126014895837573121"
+          ]
+        },
+        "author_id": "1559966903069601793",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2126029974071386169",
+        "created_at": "2026-11-26T19:07:00.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:07:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126029974071386169"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/THuivIEgW0",
+              "end": 34,
+              "expanded_url": "https://x.com/Starxi114514/status/2126029974071386169/photo/1",
+              "media_key": "3_2126014895837573121",
+              "start": 11,
+              "url": "https://t.co/THuivIEgW0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126029974071386169",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126014895837573121"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 3846,
+          "like_count": 128,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "是故意的还是不小心（ https://t.co/THuivIEgW0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@YongQuan/@JDEIYJ\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "YongQuan"
+              },
+              {
+                "end": 44,
+                "start": 37,
+                "username": "JDEIYJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2126121148307935516",
+        "name": "雪秋",
+        "pinned_tweet_id": "2086069162305335385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10046,
+          "following_count": 2293,
+          "like_count": 33427,
+          "listed_count": 27,
+          "media_count": 1778,
+          "tweet_count": 6374
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-17T18:14:47.000Z",
+        "description": "一个尝试靠X活下去的家暴党天残党MtX🏳️‍⚧️\n希望大家多多来我的帖子下玩\n这样我才能有饭吃呜呜\n妹妹@mhtqwq 最爱磕的小情侣@XUEQIUxka & @YongQuan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 52,
+                "username": "mhtqwq"
+              },
+              {
+                "end": 77,
+                "start": 67,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 89,
+                "start": 80,
+                "username": "YongQuan"
+              }
+            ]
+          }
+        },
+        "id": "1559966903069601793",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2126121074509123805",
+        "name": "星析BlinkyZz🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2125438541635223758",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1559966903069601793/1786850277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080935349145018368/FtJClhkc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12359,
+          "following_count": 645,
+          "like_count": 9003,
+          "listed_count": 53,
+          "media_count": 354,
+          "tweet_count": 625
+        },
+        "url": "",
+        "username": "Starxi114514",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

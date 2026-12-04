@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106825495728017409",
+        "3_2106825495740600320",
+        "3_2106825495744843776",
+        "3_2106825495723782144"
+      ]
+    },
+    "author_id": "1368897611672018953",
+    "conversation_id": "2107036823424008279",
+    "created_at": "2026-10-05T09:15:00.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T10:15:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107036823424008279"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/nBtq3HU7ic",
+          "end": 31,
+          "expanded_url": "https://x.com/XUEQIUxka/status/2107036823424008279/photo/1",
+          "media_key": "3_2106825495728017409",
+          "start": 8,
+          "url": "https://t.co/nBtq3HU7ic"
+        },
+        {
+          "display_url": "pic.x.com/nBtq3HU7ic",
+          "end": 31,
+          "expanded_url": "https://x.com/XUEQIUxka/status/2107036823424008279/photo/1",
+          "media_key": "3_2106825495740600320",
+          "start": 8,
+          "url": "https://t.co/nBtq3HU7ic"
+        },
+        {
+          "display_url": "pic.x.com/nBtq3HU7ic",
+          "end": 31,
+          "expanded_url": "https://x.com/XUEQIUxka/status/2107036823424008279/photo/1",
+          "media_key": "3_2106825495744843776",
+          "start": 8,
+          "url": "https://t.co/nBtq3HU7ic"
+        },
+        {
+          "display_url": "pic.x.com/nBtq3HU7ic",
+          "end": 31,
+          "expanded_url": "https://x.com/XUEQIUxka/status/2107036823424008279/photo/1",
+          "media_key": "3_2106825495723782144",
+          "start": 8,
+          "url": "https://t.co/nBtq3HU7ic"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107036823424008279",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106825495728017409"
+      },
+      {
+        "media_key": "3_2106825495740600320"
+      },
+      {
+        "media_key": "3_2106825495744843776"
+      },
+      {
+        "media_key": "3_2106825495723782144"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "怎么到处都有咪 https://t.co/nBtq3HU7ic"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1344,
+        "media_key": "3_2106825495728017409",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTzyoDya0AEzmA9.jpg",
+        "width": 1090
+      },
+      {
+        "height": 1346,
+        "media_key": "3_2106825495740600320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTzyoD1a0AADClk.jpg",
+        "width": 1090
+      },
+      {
+        "height": 1340,
+        "media_key": "3_2106825495744843776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTzyoD2bkAAuZKq.jpg",
+        "width": 1088
+      },
+      {
+        "height": 1346,
+        "media_key": "3_2106825495723782144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTzyoDxaMAABwd_.jpg",
+        "width": 1090
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106825495728017409",
+            "3_2106825495740600320",
+            "3_2106825495744843776",
+            "3_2106825495723782144"
+          ]
+        },
+        "author_id": "1368897611672018953",
+        "conversation_id": "2107036823424008279",
+        "created_at": "2026-10-05T09:15:00.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T10:15:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107036823424008279"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nBtq3HU7ic",
+              "end": 31,
+              "expanded_url": "https://x.com/XUEQIUxka/status/2107036823424008279/photo/1",
+              "media_key": "3_2106825495728017409",
+              "start": 8,
+              "url": "https://t.co/nBtq3HU7ic"
+            },
+            {
+              "display_url": "pic.x.com/nBtq3HU7ic",
+              "end": 31,
+              "expanded_url": "https://x.com/XUEQIUxka/status/2107036823424008279/photo/1",
+              "media_key": "3_2106825495740600320",
+              "start": 8,
+              "url": "https://t.co/nBtq3HU7ic"
+            },
+            {
+              "display_url": "pic.x.com/nBtq3HU7ic",
+              "end": 31,
+              "expanded_url": "https://x.com/XUEQIUxka/status/2107036823424008279/photo/1",
+              "media_key": "3_2106825495744843776",
+              "start": 8,
+              "url": "https://t.co/nBtq3HU7ic"
+            },
+            {
+              "display_url": "pic.x.com/nBtq3HU7ic",
+              "end": 31,
+              "expanded_url": "https://x.com/XUEQIUxka/status/2107036823424008279/photo/1",
+              "media_key": "3_2106825495723782144",
+              "start": 8,
+              "url": "https://t.co/nBtq3HU7ic"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107036823424008279",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106825495728017409"
+          },
+          {
+            "media_key": "3_2106825495740600320"
+          },
+          {
+            "media_key": "3_2106825495744843776"
+          },
+          {
+            "media_key": "3_2106825495723782144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "怎么到处都有咪 https://t.co/nBtq3HU7ic"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2107036823424008279",
+        "name": "雪秋",
+        "pinned_tweet_id": "1794216825783566349",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10009,
+          "following_count": 2321,
+          "like_count": 33601,
+          "listed_count": 27,
+          "media_count": 2163,
+          "tweet_count": 6637
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

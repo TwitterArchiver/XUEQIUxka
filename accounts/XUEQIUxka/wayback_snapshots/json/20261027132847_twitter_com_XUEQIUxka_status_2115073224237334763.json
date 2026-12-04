@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1368897611672018953",
+    "conversation_id": "2115073224237334763",
+    "created_at": "2026-10-27T13:28:47.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T14:28:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115073224237334763"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lava5438/statu…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/lava5438/status/2115072577244922124",
+          "start": 8,
+          "url": "https://t.co/a5pJk9pWbd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115073224237334763",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115072577244922124",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "很有趣，不是吗 https://t.co/a5pJk9pWbd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2115072547851026432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVo_RrDXQAA3jex.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1368897611672018953",
+        "conversation_id": "2115073224237334763",
+        "created_at": "2026-10-27T13:28:47.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T14:28:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115073224237334763"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lava5438/statu…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/lava5438/status/2115072577244922124",
+              "start": 8,
+              "url": "https://t.co/a5pJk9pWbd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115073224237334763",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115072577244922124",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "很有趣，不是吗 https://t.co/a5pJk9pWbd"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115072547851026432"
+          ]
+        },
+        "author_id": "1716065311097761792",
+        "conversation_id": "2115072577244922124",
+        "created_at": "2026-10-27T13:26:13.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T14:26:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115072577244922124"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qdiAJd2Ywy",
+              "end": 39,
+              "expanded_url": "https://x.com/lava5438/status/2115072577244922124/photo/1",
+              "media_key": "3_2115072547851026432",
+              "start": 16,
+              "url": "https://t.co/qdiAJd2Ywy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115072577244922124",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115072547851026432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好像见到了什么很厉害的人的样子 https://t.co/qdiAJd2Ywy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2115073224237334763",
+        "name": "雪秋",
+        "pinned_tweet_id": "2086069162305335385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10116,
+          "following_count": 2318,
+          "like_count": 33418,
+          "listed_count": 27,
+          "media_count": 1772,
+          "tweet_count": 6312
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-22T12:14:17.000Z",
+        "description": "MtF🏳‍⚧ | 嵌入式 | 坐标南京 | 爱好酒精 | 无证含糖 | 185cm | birth - 2004.02 | HRT - 2025.04.07 | 平胸但泌乳 | 活在他人的评价里",
+        "id": "1716065311097761792",
+        "is_identity_verified": false,
+        "location": "5.2km",
+        "most_recent_tweet_id": "2115073195128893534",
+        "name": "lava081🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1716065311097761792/1791907554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004878820084776961/4axV-_Au_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 218,
+          "following_count": 126,
+          "like_count": 520,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 59
+        },
+        "url": "",
+        "username": "lava5438",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1368897611672018953",
+    "conversation_id": "2115701730742808811",
+    "created_at": "2026-10-30T04:12:18.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T05:12:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116020345669091376"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1683218035602255872",
+          "start": 0,
+          "username": "jlxc2001"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116020345669091376",
+    "in_reply_to_user_id": "1683218035602255872",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115701730742808811",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jlxc2001 精彩"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2768,
+        "media_key": "3_2115701711352532992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVx7fzvakAABR7y.jpg",
+        "width": 1272
+      },
+      {
+        "height": 2768,
+        "media_key": "3_2115701722115092480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVx7gb1aMAArmjn.jpg",
+        "width": 1272
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1368897611672018953",
+        "conversation_id": "2115701730742808811",
+        "created_at": "2026-10-30T04:12:18.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T05:12:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116020345669091376"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1683218035602255872",
+              "start": 0,
+              "username": "jlxc2001"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116020345669091376",
+        "in_reply_to_user_id": "1683218035602255872",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115701730742808811",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jlxc2001 精彩"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115701711352532992",
+            "3_2115701722115092480"
+          ]
+        },
+        "author_id": "1683218035602255872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          }
+        ],
+        "conversation_id": "2115701730742808811",
+        "created_at": "2026-10-29T07:06:15.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T08:06:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115701730742808811"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VcWiPgO4IE",
+              "end": 166,
+              "expanded_url": "https://x.com/jlxc2001/status/2115701730742808811/photo/1",
+              "media_key": "3_2115701711352532992",
+              "start": 143,
+              "url": "https://t.co/VcWiPgO4IE"
+            },
+            {
+              "display_url": "pic.x.com/VcWiPgO4IE",
+              "end": 166,
+              "expanded_url": "https://x.com/jlxc2001/status/2115701730742808811/photo/1",
+              "media_key": "3_2115701722115092480",
+              "start": 143,
+              "url": "https://t.co/VcWiPgO4IE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115701730742808811",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115701711352532992"
+          },
+          {
+            "media_key": "3_2115701722115092480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "刚刚我在赶项目，突然有人来敲门，我以为是外卖员呢，一开门，进来四五个警察😨😨😨\n进来就问我的 3D 打印机在哪里，我以为是来备案的，又或者是我最近买的一堆电子零件和工具要备案。\n结果是我之前在闲鱼上买的3D 打印机，是卖家偷来的。\n之前卖家和我说叫个顺丰跑腿小哥上门送货然后代收现金。\n后来，阿 sir 告诉我说，那个顺丰跑腿小哥就是卖家假扮的😨😨😨\n阿 sir 当场拿卖家的手机给我退了 1700\n不过也算是因祸得福了，当时本来就赶项目，所以急需 3D 打印机，就花 850 买了两台，现在拼多多上差不多 894就可以买一台，也就是说贵 44 块钱就可以买台全新的😋😋😋"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 415,
+          "impression_count": 755407,
+          "like_count": 2379,
+          "quote_count": 19,
+          "reply_count": 430,
+          "retweet_count": 65
+        },
+        "reply_settings": "everyone",
+        "text": "刚刚我在赶项目，突然有人来敲门，我以为是外卖员呢，一开门，进来四五个警察😨😨😨\n进来就问我的 3D 打印机在哪里，我以为是来备案的，又或者是我最近买的一堆电子零件和工具要备案。\n结果是我之前在闲鱼上买的3D 打印机，是卖家偷来的。\n之前卖家和我说叫个顺丰跑腿小哥上门送货然后代收现金。 https://t.co/VcWiPgO4IE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2116020345669091376",
+        "name": "雪秋",
+        "pinned_tweet_id": "2086069162305335385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10110,
+          "following_count": 2316,
+          "like_count": 33416,
+          "listed_count": 27,
+          "media_count": 1773,
+          "tweet_count": 6316
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-23T20:50:49.000Z",
+        "description": "可能是个技术宅（\n喜欢数码，DIY还有初音未来，是产品经理（\n公司在深圳和江西萍乡，有手机或者汽车发布会的时候，发布会所在城市线下可面基\n\nこちら技術オタクです（たぶん\nガジェット、DIY、そして初音ミクが大好きなプロダクトマネージャーです。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jlxc2001.com",
+                "end": 23,
+                "expanded_url": "http://jlxc2001.com",
+                "start": 0,
+                "url": "https://t.co/625h9MQZlk"
+              }
+            ]
+          }
+        },
+        "id": "1683218035602255872",
+        "is_identity_verified": false,
+        "location": "中国深圳",
+        "most_recent_tweet_id": "2115958946674663604",
+        "name": "江灵夏草",
+        "pinned_tweet_id": "2086124504057782639",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1683218035602255872/1769358574",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1934604096973271040/LyHoR0xg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26188,
+          "following_count": 248,
+          "like_count": 854,
+          "listed_count": 58,
+          "media_count": 1518,
+          "tweet_count": 3991
+        },
+        "url": "https://t.co/625h9MQZlk",
+        "username": "jlxc2001",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

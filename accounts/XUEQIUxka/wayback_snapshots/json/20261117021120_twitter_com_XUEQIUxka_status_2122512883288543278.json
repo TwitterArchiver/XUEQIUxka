@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122314620384010240"
+      ],
+      "media_source_tweet_id": [
+        "2122494936482275489"
+      ]
+    },
+    "author_id": "1368897611672018953",
+    "conversation_id": "2122512883288543278",
+    "created_at": "2026-11-17T02:11:20.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T03:11:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122512883288543278"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1559966903069601793",
+          "start": 3,
+          "username": "Starxi114514"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KmLo6ZRcu0",
+          "end": 107,
+          "expanded_url": "https://x.com/Starxi114514/status/2122494936482275489/photo/1",
+          "media_key": "3_2122314620384010240",
+          "start": 84,
+          "url": "https://t.co/KmLo6ZRcu0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122512883288543278",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122314620384010240"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122494936482275489",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Starxi114514: （憋笑）\n我的笑点和道德在打架\n\n东西部协作丨“弘扬南梁精神 感悟信仰力量”津企庆阳行活动走进南梁\n\n东西部协作丨“弘扬南梁精神… https://t.co/KmLo6ZRcu0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2122314620384010240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXP55xmbYAAgcg5.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122314620384010240"
+          ],
+          "media_source_tweet_id": [
+            "2122494936482275489"
+          ]
+        },
+        "author_id": "1368897611672018953",
+        "conversation_id": "2122512883288543278",
+        "created_at": "2026-11-17T02:11:20.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T03:11:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122512883288543278"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1559966903069601793",
+              "start": 3,
+              "username": "Starxi114514"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KmLo6ZRcu0",
+              "end": 107,
+              "expanded_url": "https://x.com/Starxi114514/status/2122494936482275489/photo/1",
+              "media_key": "3_2122314620384010240",
+              "start": 84,
+              "url": "https://t.co/KmLo6ZRcu0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122512883288543278",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122314620384010240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122494936482275489",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Starxi114514: （憋笑）\n我的笑点和道德在打架\n\n东西部协作丨“弘扬南梁精神 感悟信仰力量”津企庆阳行活动走进南梁\n\n东西部协作丨“弘扬南梁精神… https://t.co/KmLo6ZRcu0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122314620384010240"
+          ]
+        },
+        "author_id": "1559966903069601793",
+        "conversation_id": "2122494936482275489",
+        "created_at": "2026-11-17T01:00:01.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T02:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122494936482275489"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KmLo6ZRcu0",
+              "end": 88,
+              "expanded_url": "https://x.com/Starxi114514/status/2122494936482275489/photo/1",
+              "media_key": "3_2122314620384010240",
+              "start": 65,
+              "url": "https://t.co/KmLo6ZRcu0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122494936482275489",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122314620384010240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "（憋笑）\n我的笑点和道德在打架\n\n东西部协作丨“弘扬南梁精神 感悟信仰力量”津企庆阳行活动走进南梁\n\n东西部协作丨“弘扬南梁精神 感悟信仰力量”津企庆阳行活动走进南梁。南梁位于甘肃省庆阳市华池县东北部，地处陕甘两省交界，在中国的地理版图上是一个名不见经传的小地方，但在中国革命史上具有“两点一存”的重要历史地位。南梁革命纪念馆通过大量运用图片、文物、雕塑、场景复原及声、光、电等陈展形式，全面再现了波澜壮阔的陕甘革命斗争史和伟大的“南梁精神”。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 68,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "（憋笑）\n我的笑点和道德在打架\n\n东西部协作丨“弘扬南梁精神 感悟信仰力量”津企庆阳行活动走进南梁\n\n东西部协作丨“弘扬南梁精神 https://t.co/KmLo6ZRcu0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2122512895024185742",
+        "name": "雪秋",
+        "pinned_tweet_id": "2086069162305335385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10079,
+          "following_count": 2313,
+          "like_count": 33407,
+          "listed_count": 27,
+          "media_count": 1776,
+          "tweet_count": 6355
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-17T18:14:47.000Z",
+        "description": "一个尝试靠X活下去的家暴党天残党MtX🏳️‍⚧️\n希望大家多多来我的帖子下玩\n这样我才能有饭吃呜呜\n妹妹@mhtqwq 最爱磕的小情侣@XUEQIUxka & @YongQuan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 52,
+                "username": "mhtqwq"
+              },
+              {
+                "end": 77,
+                "start": 67,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 89,
+                "start": 80,
+                "username": "YongQuan"
+              }
+            ]
+          }
+        },
+        "id": "1559966903069601793",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2122510959659175982",
+        "name": "星析BlinkyZz",
+        "pinned_tweet_id": "2088256727607349536",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1559966903069601793/1786850277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080935349145018368/FtJClhkc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12262,
+          "following_count": 467,
+          "like_count": 8606,
+          "listed_count": 53,
+          "media_count": 297,
+          "tweet_count": 442
+        },
+        "url": "",
+        "username": "Starxi114514",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

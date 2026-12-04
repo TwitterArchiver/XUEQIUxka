@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1368897611672018953",
+    "conversation_id": "2125561186645074255",
+    "created_at": "2026-11-25T12:07:03.000Z",
+    "display_text_range": [
+      10,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T13:07:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125561902801805479"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1545277694325116928",
+          "start": 0,
+          "username": "YongQuan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125561902801805479",
+    "in_reply_to_user_id": "1545277694325116928",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125561186645074255",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YongQuan 抱抱抱抱，我一直会在"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1368897611672018953",
+        "conversation_id": "2125561186645074255",
+        "created_at": "2026-11-25T12:07:03.000Z",
+        "display_text_range": [
+          10,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T13:07:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125561902801805479"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1545277694325116928",
+              "start": 0,
+              "username": "YongQuan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125561902801805479",
+        "in_reply_to_user_id": "1545277694325116928",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125561186645074255",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YongQuan 抱抱抱抱，我一直会在"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2125561186645074255",
+        "created_at": "2026-11-25T12:04:12.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T13:04:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125561186645074255"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 0,
+              "tag": "Worlds2026"
+            },
+            {
+              "end": 19,
+              "start": 12,
+              "tag": "BLGWIN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125561186645074255",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 11,
+                "start": 0,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 19,
+                "start": 12,
+                "tag": "BLGWIN"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 1256,
+                "id": "1465701247021838341",
+                "start": 1247,
+                "username": "Show5560"
+              },
+              {
+                "end": 1336,
+                "id": "1368897611672018953",
+                "start": 1326,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 1350,
+                "id": "1689704132242980870",
+                "start": 1337,
+                "username": "LuochancyOWO"
+              },
+              {
+                "end": 1847,
+                "id": "1465701247021838341",
+                "start": 1838,
+                "username": "Show5560"
+              },
+              {
+                "end": 2402,
+                "id": "1368897611672018953",
+                "start": 2392,
+                "username": "XUEQIUxka"
+              }
+            ]
+          },
+          "text": "#Worlds2026 #BLGWIN \n一些本应该在2024年11月的伦敦发出来的话。\n没想到这一等又是两年好在这一次终于等到了冠军\n\n故事要从这里开始说起\n22年 那时候的我，还在经历一段漫长的自我探索。也是在那时，我开始喜欢上BLG。理由很简单，这是B站的队伍，还有那抹对我有着特殊意义的蓝粉白。\n2023年，我第一次开始HRT，也开始活跃在X上。认识了许多新朋友，第一次拥有了1K关注者，也第一次试着以更加真实的自己面对这个世界\n当然，那年的BLG同样初出茅庐。作为LPL二号种子，MSI面对Gen.G打出3:0，意气风发。那时候的我们，好像都对未来充满了期待。\n可秋天来得太快。十月和十一月，两位熟悉的朋友先后离世。我在话剧演出时忘了词，还经历了一些误解，又在十一月查出了早期肺癌。好在后来痊愈了。\n而BLG，也在那年的首尔倒在了WBG的四强。\n但同时我开始学着自主选择，学着接受自己，也学着面对那些突如其来的离别。\n2024年 袁玺把卓定挖来了。\n当时佛山的春决 台风天 我在现场 赛前左手那句“十张身份证的比赛，这次我会赢”，终于随着银龙杯落到了现实里。\n那一年，我创立了小药娘，开始尝试独立经营自己的事业，也在舞台演出和导播方面取得了一些成绩，得到了属于自己的认可。可成都的MSI，Gen.G的28275，又一次留下了难以释怀的记忆。\n生活里也有不少风波。很多事情明明正在变好，却又突然偏离了原本期待的方向。\n十一月，伦敦。那时我因为工作来到这里，也想亲眼见证BLG捧杯，为自己的高中三年画上一个圆满的句号。别人的高中三年，是IG、FPX和SN的两冠一亚；别人的大学四年，是三冠一亚。\n而我的高中三年，却始终在看LCK的队伍一次次登顶。从DRX到T1，属于LPL的金色雨，似乎总是差那么一点。那场决赛，BLG一度拿到了冠军点。我真的以为，这次终于轮到我们了。\n可最后还是2:3。\nFaker的加里奥，Bin没能完成的冠军梦，还有那座近在咫尺的召唤师奖杯。我没有提前离开场馆，而是默默看完了Faker的第五次加冕。\n从小学到高三，他依然在那里。\n海到无边天作岸，山登绝顶我为峰。\n最高的山，最长的河。赛后我哭了，哭得很难受。\n但我依然在朋友圈写下：“成都见，晚安。”仿佛希望25年能够弥补遗憾\n那晚Bin在X上发了一句：“how can i sleep”谁又能想到，这一觉，竟然要等上整整两年。\n2025年，Xun离开，BLG经历了一次又一次的调整。而我的生活，也乱成了一团。网络上的攻击、现实里的压力、感情中的消耗，还有那场考得一班的高考（至少有大学上了）。我几乎不敢再看比赛，却还是穿着BLG的队服走进考场，穿着它去了很多地方。温哥华的MSI，深圳的银龙杯，最后是一号种子十六强。那一年，我们好像都在努力往前走，却始终没能找到最好的答案。\n直到2026年，到贤来了，勋子也回来了。\nBLG在圣保罗拿到了建队以来第一座国际赛事冠军。而我也终于靠着自媒体实现了经济独立，后来还帮助@Show5560实现了经济独立。我开始有能力决定自己想过怎样的生活，也终于有了照顾好自己、帮助身边朋友的底气。\n更幸运的是，我遇见了雪秋。\n还记得厦门，我、@XUEQIUxka和@LuochancyOWO三个人吃着简餐，看着BLG拿下第二赛段优胜者。那是我第一次和对象一起出门。喜欢的人就在身边，喜欢的队伍也在赢。那一刻真的很幸福。\n可惜，后来的MSI决赛还是输给了HLE。我们也经历了一段很难熬的日子。生活里的压力、情绪的反复，还有许多没能及时说出口的委屈。\n第三赛段，牢枪来了。我看着Bin慢慢调整心态，变得更加相信队友，也越来越有团队意识。而我也在和雪秋的相处中，一点一点找回自己的节奏。\n瑞士轮，Viper说出了队内存在的沟通问题。看完采访之后，我也终于鼓起勇气，把一直积攒在心里的委屈告诉了雪秋。有些话说开了，日子真的会慢慢变好。\n然后，BLG也开始赢了。\nHLE，报了MSI的仇。\nDK，报了EWC的仇。\nT1，报了伦敦的仇。\n最后是Gen.G。2023年MSI故事开始的地方，终于在2026年的世界赛有了答案。\n决赛第二局打到53分钟，我真的又软脚了。Gen.G那个EZ、卡尔玛、大虫子的阵容，前期打成那样，按照我以前的比赛理解，25分钟基地就该爆炸了。结果硬是撑到了53分钟。\n仿佛成都的28275，伦敦的加里奥，过去那些没能释怀的遗憾，仿佛又一次回到了眼前。好在@Show5560一直鼓励我，硬是把我套牢了，不让我跑。\n第四局。Bin的格温，左手的卡牌，还有Viper的AP下路。3:1。终于赢了。那一刻，我真的有些恍惚。等了这么多年，终于等到了。\n我第一时间给雪秋发了消息：“圆梦了。”\n后来，有位推友私信我。他说，怎么感觉LPL有点大结局了，甚至整个LOL都有些大结局的感觉。还说，已经提不起兴趣看下一届世界赛了，可惜没能见到Gen.G的第五局。\n我看着这些话，突然有些感慨。大概是真的等了太久吧。\n回头想想，最初吸引我的那抹蓝粉白，恰好也是Trans旗帜的颜色。那些年，我看着BLG寻找属于自己的冠军，也在寻找属于自己的答案。\n如今，他们终于登上了世界之巅。而我也渐渐学会了接受自己，有了独立生活的底气，还有愿意陪我一起走向未来的人。\n我常觉得，时间本没有刻度。是一场场比赛、一个个人、一次次相遇与告别，让我们记住了自己走过的路，也让那些平凡的日子有了特别的意义。\n若干年后，关于2026年的记忆，又会是怎样呢？我想，我会记得这座奖杯，记得那些陪我走过低谷的人，也记得那个终于能够坦然面对自己的少年。\n有人说，这是LPL的大结局。但我想说明年依然会有新的赛季，我们也还有很长的路要走。\n\n始于此，终未知。\n\n谨以此文纪念我热爱联盟、追随BLG的这些9年，也纪念我和@XUEQIUxka共同走过的221天。\n\n故事还会继续。\n\nHave a nice dream."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 35,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "#Worlds2026 #BLGWIN \n一些本应该在2024年11月的伦敦发出来的话。\n没想到这一等又是两年好在这一次终于等到了冠军\n\n故事要从这里开始说起\n22年 那时候的我，还在经历一段漫长的自我探索。也是在那时，我开始喜欢上BLG。理由很简单，这是B站的队伍，还有那抹对我有着特殊意义的蓝粉白。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@YongQuan/@JDEIYJ\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "YongQuan"
+              },
+              {
+                "end": 44,
+                "start": 37,
+                "username": "JDEIYJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2125561902801805479",
+        "name": "雪秋",
+        "pinned_tweet_id": "2086069162305335385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10049,
+          "following_count": 2295,
+          "like_count": 33425,
+          "listed_count": 27,
+          "media_count": 1778,
+          "tweet_count": 6373
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka/@Xyliaxka\n私信已关 有事联系小号@JDEIVJ\n\n他的简历是被看完扔进垃圾桶的那一种",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 28,
+                "start": 19,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 47,
+                "start": 40,
+                "username": "JDEIVJ"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2125561186645074255",
+        "name": "感觉你是大小铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13579,
+          "following_count": 5033,
+          "like_count": 57467,
+          "listed_count": 38,
+          "media_count": 8617,
+          "tweet_count": 21035
+        },
+        "url": "",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106824496976138240",
+        "3_2106824497034878976",
+        "3_2106824496976211968",
+        "3_2106824496980332544"
+      ]
+    },
+    "author_id": "1368897611672018953",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2106824545692967018",
+    "created_at": "2026-10-04T19:11:29.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T20:11:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106824545692967018"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/BKYMM7AQhd",
+          "end": 44,
+          "expanded_url": "https://x.com/XUEQIUxka/status/2106824545692967018/photo/1",
+          "media_key": "3_2106824496976138240",
+          "start": 21,
+          "url": "https://t.co/BKYMM7AQhd"
+        },
+        {
+          "display_url": "pic.x.com/BKYMM7AQhd",
+          "end": 44,
+          "expanded_url": "https://x.com/XUEQIUxka/status/2106824545692967018/photo/1",
+          "media_key": "3_2106824497034878976",
+          "start": 21,
+          "url": "https://t.co/BKYMM7AQhd"
+        },
+        {
+          "display_url": "pic.x.com/BKYMM7AQhd",
+          "end": 44,
+          "expanded_url": "https://x.com/XUEQIUxka/status/2106824545692967018/photo/1",
+          "media_key": "3_2106824496976211968",
+          "start": 21,
+          "url": "https://t.co/BKYMM7AQhd"
+        },
+        {
+          "display_url": "pic.x.com/BKYMM7AQhd",
+          "end": 44,
+          "expanded_url": "https://x.com/XUEQIUxka/status/2106824545692967018/photo/1",
+          "media_key": "3_2106824496980332544",
+          "start": 21,
+          "url": "https://t.co/BKYMM7AQhd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106824545692967018",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106824496976138240"
+      },
+      {
+        "media_key": "3_2106824497034878976"
+      },
+      {
+        "media_key": "3_2106824496976211968"
+      },
+      {
+        "media_key": "3_2106824496980332544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "现在的我们至今不知道我师兄到底问了什么？ https://t.co/BKYMM7AQhd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2772,
+        "media_key": "3_2106824496976138240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTzxt7JakAAkZI4.jpg",
+        "width": 1272
+      },
+      {
+        "height": 1537,
+        "media_key": "3_2106824497034878976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTzxt7Xa4AAmARC.jpg",
+        "width": 1279
+      },
+      {
+        "height": 1706,
+        "media_key": "3_2106824496976211968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTzxt7JbsAAzed_.jpg",
+        "width": 1279
+      },
+      {
+        "height": 1706,
+        "media_key": "3_2106824496980332544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTzxt7KakAARnT8.jpg",
+        "width": 1279
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106824496976138240",
+            "3_2106824497034878976",
+            "3_2106824496976211968",
+            "3_2106824496980332544"
+          ]
+        },
+        "author_id": "1368897611672018953",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2106824545692967018",
+        "created_at": "2026-10-04T19:11:29.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T20:11:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106824545692967018"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BKYMM7AQhd",
+              "end": 44,
+              "expanded_url": "https://x.com/XUEQIUxka/status/2106824545692967018/photo/1",
+              "media_key": "3_2106824496976138240",
+              "start": 21,
+              "url": "https://t.co/BKYMM7AQhd"
+            },
+            {
+              "display_url": "pic.x.com/BKYMM7AQhd",
+              "end": 44,
+              "expanded_url": "https://x.com/XUEQIUxka/status/2106824545692967018/photo/1",
+              "media_key": "3_2106824497034878976",
+              "start": 21,
+              "url": "https://t.co/BKYMM7AQhd"
+            },
+            {
+              "display_url": "pic.x.com/BKYMM7AQhd",
+              "end": 44,
+              "expanded_url": "https://x.com/XUEQIUxka/status/2106824545692967018/photo/1",
+              "media_key": "3_2106824496976211968",
+              "start": 21,
+              "url": "https://t.co/BKYMM7AQhd"
+            },
+            {
+              "display_url": "pic.x.com/BKYMM7AQhd",
+              "end": 44,
+              "expanded_url": "https://x.com/XUEQIUxka/status/2106824545692967018/photo/1",
+              "media_key": "3_2106824496980332544",
+              "start": 21,
+              "url": "https://t.co/BKYMM7AQhd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106824545692967018",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106824496976138240"
+          },
+          {
+            "media_key": "3_2106824497034878976"
+          },
+          {
+            "media_key": "3_2106824496976211968"
+          },
+          {
+            "media_key": "3_2106824496980332544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "现在的我们至今不知道我师兄到底问了什么？ https://t.co/BKYMM7AQhd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n官方uk账号：@XUEQIUxka_uk\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              },
+              {
+                "end": 102,
+                "start": 89,
+                "username": "XUEQIUxka_uk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2106824545692967018",
+        "name": "雪秋",
+        "pinned_tweet_id": "1794216825783566349",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9995,
+          "following_count": 2321,
+          "like_count": 33596,
+          "listed_count": 27,
+          "media_count": 2145,
+          "tweet_count": 6616
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

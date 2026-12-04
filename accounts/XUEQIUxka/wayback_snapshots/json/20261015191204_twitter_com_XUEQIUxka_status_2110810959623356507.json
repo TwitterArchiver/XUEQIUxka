@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1368897611672018953",
+    "conversation_id": "2110603924927590606",
+    "created_at": "2026-10-15T19:12:04.000Z",
+    "display_text_range": [
+      10,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T20:12:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110810959623356507"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1547584851007913984",
+          "start": 0,
+          "username": "MTF_yuer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110810959623356507",
+    "in_reply_to_user_id": "1547584851007913984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110603924927590606",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MTF_yuer 等等，你怎么在我家附近，不到5km？啊？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1368897611672018953",
+        "conversation_id": "2110603924927590606",
+        "created_at": "2026-10-15T19:12:04.000Z",
+        "display_text_range": [
+          10,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T20:12:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110810959623356507"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1547584851007913984",
+              "start": 0,
+              "username": "MTF_yuer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110810959623356507",
+        "in_reply_to_user_id": "1547584851007913984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110603924927590606",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MTF_yuer 等等，你怎么在我家附近，不到5km？啊？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1547584851007913984",
+        "conversation_id": "2110603924927590606",
+        "created_at": "2026-10-15T05:29:23.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T06:29:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110603924927590606"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/MTF_yuer/statu…",
+              "end": 147,
+              "expanded_url": "https://twitter.com/MTF_yuer/status/2109108638254354553",
+              "start": 124,
+              "url": "https://t.co/Zf48fs6XCN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110603924927590606",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 21527,
+          "like_count": 105,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109108638254354553",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "说起来，我刚被送到医院时下体框框流血，当时要我先缴押金，但是刚好我手机又没电了，到处问人借充电器，医生对我爱答不理，不缴了押金什么都没给我弄就晾着，直到我借完充电器缴完钱，已经被晾了一个多小时，，，完事了手术完跟我说，你再晚一点来就没命了（？啊） https://t.co/Zf48fs6XCN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2110810959623356507",
+        "name": "雪秋",
+        "pinned_tweet_id": "2086069162305335385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10139,
+          "following_count": 2321,
+          "like_count": 33441,
+          "listed_count": 27,
+          "media_count": 1772,
+          "tweet_count": 6294
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-14T14:12:44.000Z",
+        "description": "05/MTF/HRT2022.7.3/去势2026.10.4/SRS20??.?.?/同类互fo/回fo私信/讨厌od自残/反向深柜中",
+        "id": "1547584851007913984",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110775828875509920",
+        "name": "雨儿酱🏳️‍⚧️",
+        "pinned_tweet_id": "2094812460436140296",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1547584851007913984/1669449725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1559861076736770049/ata5n_VC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4048,
+          "following_count": 652,
+          "like_count": 1730,
+          "listed_count": 13,
+          "media_count": 154,
+          "tweet_count": 2669
+        },
+        "url": "",
+        "username": "MTF_yuer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

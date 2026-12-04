@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1368897611672018953",
+    "conversation_id": "2115020863804178933",
+    "created_at": "2026-10-27T12:12:20.000Z",
+    "display_text_range": [
+      8,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T13:12:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115053983324852352"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1613198074246987778",
+          "start": 0,
+          "username": "Yonkxx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115053983324852352",
+    "in_reply_to_user_id": "1613198074246987778",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115020863804178933",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yonkxx 现在APP一地双号eSIM好像没有身份证的选项了，怎么办pwp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1026,
+        "media_key": "3_2115020652931403776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVoQE_aXUAA0VsP.jpg",
+        "width": 1532
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1368897611672018953",
+        "conversation_id": "2115020863804178933",
+        "created_at": "2026-10-27T12:12:20.000Z",
+        "display_text_range": [
+          8,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T13:12:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115053983324852352"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1613198074246987778",
+              "start": 0,
+              "username": "Yonkxx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115053983324852352",
+        "in_reply_to_user_id": "1613198074246987778",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115020863804178933",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yonkxx 现在APP一地双号eSIM好像没有身份证的选项了，怎么办pwp"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115020652931403776"
+          ]
+        },
+        "author_id": "1613198074246987778",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115020863804178933",
+        "created_at": "2026-10-27T10:00:43.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T11:00:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115020863804178933"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/N4qUayJkxd",
+              "end": 93,
+              "expanded_url": "https://x.com/Yonkxx/status/2115020863804178933/photo/1",
+              "media_key": "3_2115020652931403776",
+              "start": 70,
+              "url": "https://t.co/N4qUayJkxd"
+            },
+            {
+              "display_url": "x.com/Yonkxx/status/…",
+              "end": 117,
+              "expanded_url": "https://twitter.com/Yonkxx/status/2114726254616187099",
+              "start": 94,
+              "url": "https://t.co/upQlvpNAor"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115020863804178933",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115020652931403776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1820,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114726254616187099",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中国内地一卡双号月神卡充公通过审核啦\n\n第一次用了过期的信用卡给我拒绝了，然后我用C1信用卡重新提交，直接秒过\n\n现在二维码已经发过来了😋 https://t.co/N4qUayJkxd https://t.co/upQlvpNAor"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2115053983324852352",
+        "name": "雪秋",
+        "pinned_tweet_id": "2086069162305335385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10113,
+          "following_count": 2317,
+          "like_count": 33418,
+          "listed_count": 27,
+          "media_count": 1772,
+          "tweet_count": 6310
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-11T15:36:20.000Z",
+        "description": "没啥人的小破站站长 \n记录 🤖 AI 📈 美股 🇬🇧 英卡 🇺🇸 美卡等折腾过程\nTG群：https://t.co/XYFV69KeRS",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/AnisChats",
+                "end": 68,
+                "expanded_url": "https://t.me/AnisChats",
+                "start": 45,
+                "url": "https://t.co/XYFV69KeRS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "windx.co.uk",
+                "end": 23,
+                "expanded_url": "https://windx.co.uk/",
+                "start": 0,
+                "url": "https://t.co/KOmOjrRF0v"
+              }
+            ]
+          }
+        },
+        "id": "1613198074246987778",
+        "is_identity_verified": true,
+        "location": "地址ZM资源库👉",
+        "most_recent_tweet_id": "2115050933998797038",
+        "name": "Anis 🪤",
+        "pinned_tweet_id": "2096141260021248310",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1613198074246987778/1784363983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778595776480116736/TvRfocb0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4690,
+          "following_count": 1133,
+          "like_count": 7394,
+          "listed_count": 13,
+          "media_count": 735,
+          "tweet_count": 8178
+        },
+        "url": "https://t.co/KOmOjrRF0v",
+        "username": "Yonkxx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

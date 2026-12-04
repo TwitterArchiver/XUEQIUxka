@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107020317633970177"
+      ]
+    },
+    "author_id": "1368897611672018953",
+    "conversation_id": "2106624607273017400",
+    "created_at": "2026-10-05T08:09:27.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T09:09:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107020327712895314"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1987885638038036480",
+          "start": 0,
+          "username": "mizorewww"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/FBqcktDeeD",
+          "end": 42,
+          "expanded_url": "https://x.com/XUEQIUxka/status/2107020327712895314/photo/1",
+          "media_key": "3_2107020317633970177",
+          "start": 19,
+          "url": "https://t.co/FBqcktDeeD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107020327712895314",
+    "in_reply_to_user_id": "1987885638038036480",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107020317633970177"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106624607273017400",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mizorewww +1 好用爱用 https://t.co/FBqcktDeeD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2622,
+        "media_key": "3_2107020317633970177",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT2j0L8agAEQrAU.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1630,
+        "media_key": "3_2106609758354669568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTwuafcaAAAVaos.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107020317633970177"
+          ]
+        },
+        "author_id": "1368897611672018953",
+        "conversation_id": "2106624607273017400",
+        "created_at": "2026-10-05T08:09:27.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T09:09:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107020327712895314"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1987885638038036480",
+              "start": 0,
+              "username": "mizorewww"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FBqcktDeeD",
+              "end": 42,
+              "expanded_url": "https://x.com/XUEQIUxka/status/2107020327712895314/photo/1",
+              "media_key": "3_2107020317633970177",
+              "start": 19,
+              "url": "https://t.co/FBqcktDeeD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107020327712895314",
+        "in_reply_to_user_id": "1987885638038036480",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107020317633970177"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106624607273017400",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mizorewww +1 好用爱用 https://t.co/FBqcktDeeD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106609758354669568"
+          ]
+        },
+        "author_id": "1987885638038036480",
+        "conversation_id": "2106624607273017400",
+        "created_at": "2026-10-04T05:57:00.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T06:57:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106624607273017400"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WBiE2KB70B",
+              "end": 44,
+              "expanded_url": "https://x.com/mizorewww/status/2106624607273017400/photo/1",
+              "media_key": "3_2106609758354669568",
+              "start": 21,
+              "url": "https://t.co/WBiE2KB70B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106624607273017400",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106609758354669568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1625,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "成功把starryblu会员费薅回来之人 https://t.co/WBiE2KB70B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2107020327712895314",
+        "name": "雪秋",
+        "pinned_tweet_id": "1794216825783566349",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10008,
+          "following_count": 2321,
+          "like_count": 33597,
+          "listed_count": 27,
+          "media_count": 2160,
+          "tweet_count": 6633
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-10T14:12:38.000Z",
+        "description": "大一\n开发者 交易员 欢迎私聊 兴趣使然 关注你说明我喜欢你 推文以玩抽象为主\ntelegram: @aac6fef",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 58,
+                "start": 50,
+                "username": "aac6fef"
+              }
+            ]
+          }
+        },
+        "id": "1987885638038036480",
+        "is_identity_verified": false,
+        "location": "Crazy Universe ",
+        "most_recent_tweet_id": "2107011436719542658",
+        "name": "雨夹雪❄️",
+        "pinned_tweet_id": "2082711443598971203",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987888073292881921/_qmTL0fK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6822,
+          "following_count": 1788,
+          "like_count": 41628,
+          "listed_count": 33,
+          "media_count": 1541,
+          "tweet_count": 7372
+        },
+        "url": "",
+        "username": "mizorewww",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

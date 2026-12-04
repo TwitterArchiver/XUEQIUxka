@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1368897611672018953",
+    "conversation_id": "2113958356834832759",
+    "created_at": "2026-10-27T11:59:15.000Z",
+    "display_text_range": [
+      9,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T12:59:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115050691882594413"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1304953938320306176",
+          "start": 0,
+          "username": "hry_xsu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115050691882594413",
+    "in_reply_to_user_id": "1304953938320306176",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113958356834832759",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hry_xsu 哇，羡慕"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3417,
+        "media_key": "3_2113958305597181952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVZJ4PMbUAAb5Bc.jpg",
+        "width": 3233
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2113958305592987648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVZJ4PLbUAA2wG_.jpg",
+        "width": 3072
+      },
+      {
+        "height": 4032,
+        "media_key": "3_2113958305534263296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVZJ4O9bQAAx5vy.jpg",
+        "width": 3024
+      },
+      {
+        "height": 2017,
+        "media_key": "3_2113958305538490368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVZJ4O-bwAAXofQ.jpg",
+        "width": 3378
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1368897611672018953",
+        "conversation_id": "2113958356834832759",
+        "created_at": "2026-10-27T11:59:15.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T12:59:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115050691882594413"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1304953938320306176",
+              "start": 0,
+              "username": "hry_xsu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115050691882594413",
+        "in_reply_to_user_id": "1304953938320306176",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113958356834832759",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hry_xsu 哇，羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113958305597181952",
+            "3_2113958305592987648",
+            "3_2113958305534263296",
+            "3_2113958305538490368"
+          ]
+        },
+        "author_id": "1304953938320306176",
+        "conversation_id": "2113958356834832759",
+        "created_at": "2026-10-24T11:38:42.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T12:38:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113958356834832759"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/U2h2wlY3Rf",
+              "end": 64,
+              "expanded_url": "https://x.com/hry_xsu/status/2113958356834832759/photo/1",
+              "media_key": "3_2113958305597181952",
+              "start": 41,
+              "url": "https://t.co/U2h2wlY3Rf"
+            },
+            {
+              "display_url": "pic.x.com/U2h2wlY3Rf",
+              "end": 64,
+              "expanded_url": "https://x.com/hry_xsu/status/2113958356834832759/photo/1",
+              "media_key": "3_2113958305592987648",
+              "start": 41,
+              "url": "https://t.co/U2h2wlY3Rf"
+            },
+            {
+              "display_url": "pic.x.com/U2h2wlY3Rf",
+              "end": 64,
+              "expanded_url": "https://x.com/hry_xsu/status/2113958356834832759/photo/1",
+              "media_key": "3_2113958305534263296",
+              "start": 41,
+              "url": "https://t.co/U2h2wlY3Rf"
+            },
+            {
+              "display_url": "pic.x.com/U2h2wlY3Rf",
+              "end": 64,
+              "expanded_url": "https://x.com/hry_xsu/status/2113958356834832759/photo/1",
+              "media_key": "3_2113958305538490368",
+              "start": 41,
+              "url": "https://t.co/U2h2wlY3Rf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113958356834832759",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113958305597181952"
+          },
+          {
+            "media_key": "3_2113958305592987648"
+          },
+          {
+            "media_key": "3_2113958305534263296"
+          },
+          {
+            "media_key": "3_2113958305538490368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 839,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "绳\n事后被姐姐绑在床上打傻了，报数报错好几次\n还有特么拉满的郊狼\n目前人傻傻的🥺 https://t.co/U2h2wlY3Rf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2115050691882594413",
+        "name": "雪秋",
+        "pinned_tweet_id": "2086069162305335385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10113,
+          "following_count": 2317,
+          "like_count": 33418,
+          "listed_count": 27,
+          "media_count": 1772,
+          "tweet_count": 6309
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-13T01:24:17.000Z",
+        "description": "That's ra or Harry \nen&zh | 💻笔电爱好者 | 女装 | 地雷系 | 🏳️‍🌈LGBTQ+friendly | 反生殖主义 | 大腿夹魔爪拍照开创者（x",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lunar.galaxy.gov",
+                "end": 23,
+                "expanded_url": "https://www.lunar.galaxy.gov",
+                "start": 0,
+                "url": "https://t.co/ZmiJZUPn5Q"
+              }
+            ]
+          }
+        },
+        "id": "1304953938320306176",
+        "is_identity_verified": false,
+        "location": "Lunar,Galaxy,Universe",
+        "most_recent_tweet_id": "2115050593865851287",
+        "name": "xsu_Harryyy",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1304953938320306176/1769611376",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016521299070464000/DgHXMLJt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2365,
+          "following_count": 464,
+          "like_count": 68197,
+          "listed_count": 7,
+          "media_count": 327,
+          "tweet_count": 4648
+        },
+        "url": "https://t.co/ZmiJZUPn5Q",
+        "username": "hry_xsu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

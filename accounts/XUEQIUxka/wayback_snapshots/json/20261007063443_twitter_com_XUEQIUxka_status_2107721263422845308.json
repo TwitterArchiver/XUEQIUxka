@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1368897611672018953",
+    "conversation_id": "2107573358661644772",
+    "created_at": "2026-10-07T06:34:43.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T07:34:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107721263422845308"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "784358892218134528",
+          "start": 0,
+          "username": "BeiChenPorarisu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107721263422845308",
+    "in_reply_to_user_id": "784358892218134528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107617576557973772",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BeiChenPorarisu 我哭给你看"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 592,
+        "media_key": "3_2107617568399990784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT_DAwbaoAAHlOy.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1368897611672018953",
+        "conversation_id": "2107573358661644772",
+        "created_at": "2026-10-07T06:34:43.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T07:34:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107721263422845308"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "784358892218134528",
+              "start": 0,
+              "username": "BeiChenPorarisu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107721263422845308",
+        "in_reply_to_user_id": "784358892218134528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107617576557973772",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BeiChenPorarisu 我哭给你看"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107617568399990784"
+          ]
+        },
+        "author_id": "784358892218134528",
+        "conversation_id": "2107573358661644772",
+        "created_at": "2026-10-06T23:42:42.000Z",
+        "display_text_range": [
+          10,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T00:42:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107617576557973772"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1368897611672018953",
+              "start": 0,
+              "username": "XUEQIUxka"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hz8d3jMW51",
+              "end": 34,
+              "expanded_url": "https://x.com/BeiChenPorarisu/status/2107617576557973772/photo/1",
+              "media_key": "3_2107617568399990784",
+              "start": 11,
+              "url": "https://t.co/hz8d3jMW51"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107617576557973772",
+        "in_reply_to_user_id": "1368897611672018953",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2107617568399990784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 22955,
+          "like_count": 258,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107573358661644772",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XUEQIUxka https://t.co/hz8d3jMW51"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2107721263422845308",
+        "name": "雪秋",
+        "pinned_tweet_id": "1794216825783566349",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10082,
+          "following_count": 2322,
+          "like_count": 33615,
+          "listed_count": 27,
+          "media_count": 1976,
+          "tweet_count": 6479
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-10-07T11:45:07.000Z",
+        "description": "喜欢光脚喵～",
+        "id": "784358892218134528",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2107690207013371955",
+        "name": "北辰ポラリス",
+        "pinned_tweet_id": "1776456036574191910",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/784358892218134528/1580549581",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1851642932161650688/B_meygX0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 12,
+          "like_count": 2,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 114
+        },
+        "url": "",
+        "username": "BeiChenPorarisu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

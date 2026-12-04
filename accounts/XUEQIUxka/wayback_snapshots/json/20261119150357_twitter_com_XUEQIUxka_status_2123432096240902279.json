@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1368897611672018953",
+    "conversation_id": "2122509822134571357",
+    "created_at": "2026-11-19T15:03:57.000Z",
+    "display_text_range": [
+      25,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T16:03:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123432096240902279"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1478146235756576770",
+          "start": 0,
+          "username": "UNN_Owen"
+        },
+        {
+          "end": 24,
+          "id": "1908086926391033856",
+          "start": 10,
+          "username": "1H4teTheWorld"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123432096240902279",
+    "in_reply_to_user_id": "1478146235756576770",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122990123436626123",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@UNN_Owen @1H4teTheWorld 早晚的事"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1368897611672018953",
+        "conversation_id": "2122509822134571357",
+        "created_at": "2026-11-19T15:03:57.000Z",
+        "display_text_range": [
+          25,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T16:03:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123432096240902279"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1478146235756576770",
+              "start": 0,
+              "username": "UNN_Owen"
+            },
+            {
+              "end": 24,
+              "id": "1908086926391033856",
+              "start": 10,
+              "username": "1H4teTheWorld"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123432096240902279",
+        "in_reply_to_user_id": "1478146235756576770",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122990123436626123",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@UNN_Owen @1H4teTheWorld 早晚的事"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1478146235756576770",
+        "conversation_id": "2122509822134571357",
+        "created_at": "2026-11-18T09:47:43.000Z",
+        "display_text_range": [
+          26,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T10:47:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122990123436626123"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1908086926391033856",
+              "start": 0,
+              "username": "1H4teTheWorld"
+            },
+            {
+              "end": 25,
+              "id": "1368897611672018953",
+              "start": 15,
+              "username": "XUEQIUxka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122990123436626123",
+        "in_reply_to_user_id": "1908086926391033856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122509822134571357",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@1H4teTheWorld @XUEQIUxka 你们两个什么时候做"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2123432096240902279",
+        "name": "雪秋",
+        "pinned_tweet_id": "2086069162305335385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10073,
+          "following_count": 2304,
+          "like_count": 33391,
+          "listed_count": 27,
+          "media_count": 1777,
+          "tweet_count": 6363
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-03T23:28:29.000Z",
+        "description": "梦想成为星璃璃二世",
+        "id": "1478146235756576770",
+        "is_identity_verified": false,
+        "location": "Z57/60系统",
+        "most_recent_tweet_id": "2123410613242351746",
+        "name": "The Nameless Belkan Catgirl",
+        "pinned_tweet_id": "2006400356469846046",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1478146235756576770/1775144254",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117209216952020992/fGRLkGfv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 184,
+          "following_count": 277,
+          "like_count": 12391,
+          "listed_count": 1,
+          "media_count": 220,
+          "tweet_count": 2461
+        },
+        "url": "",
+        "username": "UNN_Owen",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-04T09:20:08.000Z",
+        "description": "大号@YongQuan 对象@XUEQIUxka\n\n他的简历是被看完丢进垃圾桶的那一种",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "YongQuan"
+              },
+              {
+                "end": 24,
+                "start": 14,
+                "username": "XUEQIUxka"
+              }
+            ]
+          }
+        },
+        "id": "1908086926391033856",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2123313967506284885",
+        "name": "你是想气死铨酱么🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908086926391033856/1779854425",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063651629354917889/qg4SJRc1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2022,
+          "following_count": 871,
+          "like_count": 11313,
+          "listed_count": 2,
+          "media_count": 158,
+          "tweet_count": 804
+        },
+        "url": "",
+        "username": "1H4teTheWorld",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

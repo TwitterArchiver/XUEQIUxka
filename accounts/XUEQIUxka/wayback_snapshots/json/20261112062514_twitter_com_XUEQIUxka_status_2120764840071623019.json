@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120568075154329600"
+      ],
+      "media_source_tweet_id": [
+        "2120643481206984726"
+      ]
+    },
+    "author_id": "1368897611672018953",
+    "conversation_id": "2120764840071623019",
+    "created_at": "2026-11-12T06:25:14.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T07:25:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120764840071623019"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1545277694325116928",
+          "start": 3,
+          "username": "YongQuan"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vzAt6H1RO2",
+          "end": 44,
+          "expanded_url": "https://x.com/YongQuan/status/2120643481206984726/photo/1",
+          "media_key": "3_2120568075154329600",
+          "start": 21,
+          "url": "https://t.co/vzAt6H1RO2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120764840071623019",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120568075154329600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120643481206984726",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @YongQuan: 人类一败涂地 https://t.co/vzAt6H1RO2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120568075154329600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW3FbdmbkAAJFab.jpg",
+        "width": 1102
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120568075154329600"
+          ],
+          "media_source_tweet_id": [
+            "2120643481206984726"
+          ]
+        },
+        "author_id": "1368897611672018953",
+        "conversation_id": "2120764840071623019",
+        "created_at": "2026-11-12T06:25:14.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T07:25:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120764840071623019"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1545277694325116928",
+              "start": 3,
+              "username": "YongQuan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vzAt6H1RO2",
+              "end": 44,
+              "expanded_url": "https://x.com/YongQuan/status/2120643481206984726/photo/1",
+              "media_key": "3_2120568075154329600",
+              "start": 21,
+              "url": "https://t.co/vzAt6H1RO2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120764840071623019",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120568075154329600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120643481206984726",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @YongQuan: 人类一败涂地 https://t.co/vzAt6H1RO2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120568075154329600"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "conversation_id": "2120643481206984726",
+        "created_at": "2026-11-11T22:23:00.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T23:23:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120643481206984726"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vzAt6H1RO2",
+              "end": 30,
+              "expanded_url": "https://x.com/YongQuan/status/2120643481206984726/photo/1",
+              "media_key": "3_2120568075154329600",
+              "start": 7,
+              "url": "https://t.co/vzAt6H1RO2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120643481206984726",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120568075154329600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 642,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "人类一败涂地 https://t.co/vzAt6H1RO2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2120764852205678996",
+        "name": "雪秋",
+        "pinned_tweet_id": "2086069162305335385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10080,
+          "following_count": 2317,
+          "like_count": 33405,
+          "listed_count": 27,
+          "media_count": 1776,
+          "tweet_count": 6351
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️\n#Worlds2026 #BLGWin #iGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 63,
+                "start": 52,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 71,
+                "start": 64,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 78,
+                "start": 72,
+                "tag": "iGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2120747919275946161",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2119004737848709144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13663,
+          "following_count": 5012,
+          "like_count": 56818,
+          "listed_count": 39,
+          "media_count": 8321,
+          "tweet_count": 20525
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

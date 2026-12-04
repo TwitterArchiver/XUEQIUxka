@@ -1,0 +1,424 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1368897611672018953",
+    "conversation_id": "2112940762291941794",
+    "created_at": "2026-10-22T12:16:54.000Z",
+    "display_text_range": [
+      15,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T13:16:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113243195266179397"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2034172652093583360",
+          "start": 0,
+          "username": "mediastorm_en"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113243195266179397",
+    "in_reply_to_user_id": "2034172652093583360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112940762291941794",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mediastorm_en 你好tim，欢迎来到X！"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 1416169,
+        "height": 2160,
+        "media_key": "13_2112938824737439744",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112938824737439744/img/I8G8WbY4CJYDZLmG.jpg",
+        "public_metrics": {
+          "view_count": 6934381
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112938824737439744/vid/avc1/1280x720/RPRcROhye8eqv8_r.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112938824737439744/vid/avc1/3840x2160/3Ol0JHAoTYTEbA-K.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112938824737439744/vid/avc1/1920x1080/TboZrFId6oF3KbIx.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112938824737439744/pl/PlLU4HqFrco6e_w7.m3u8"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112938824737439744/vid/avc1/640x360/m-_mHcsRpKI6Bm7f.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112938824737439744/vid/avc1/480x270/28rQSRWfkjfwo5Xe.mp4"
+          }
+        ],
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1368897611672018953",
+        "conversation_id": "2112940762291941794",
+        "created_at": "2026-10-22T12:16:54.000Z",
+        "display_text_range": [
+          15,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T13:16:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113243195266179397"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2034172652093583360",
+              "start": 0,
+              "username": "mediastorm_en"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113243195266179397",
+        "in_reply_to_user_id": "2034172652093583360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112940762291941794",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mediastorm_en 你好tim，欢迎来到X！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112938824737439744"
+          ]
+        },
+        "author_id": "2034172652093583360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "2112940762291941794",
+        "created_at": "2026-10-21T16:15:08.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T17:15:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112940762291941794"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AR7oHSbw3p",
+              "end": 64,
+              "expanded_url": "https://x.com/mediastorm_en/status/2112940762291941794/video/1",
+              "media_key": "13_2112938824737439744",
+              "start": 41,
+              "url": "https://t.co/AR7oHSbw3p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112940762291941794",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2112938824737439744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36558,
+          "impression_count": 22440973,
+          "like_count": 88753,
+          "quote_count": 1706,
+          "reply_count": 2248,
+          "retweet_count": 6237
+        },
+        "reply_settings": "everyone",
+        "text": "iPhone Duo Review: 10,000 Folds Later... https://t.co/AR7oHSbw3p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2113243195266179397",
+        "name": "雪秋",
+        "pinned_tweet_id": "2086069162305335385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10107,
+          "following_count": 2319,
+          "like_count": 33432,
+          "listed_count": 27,
+          "media_count": 1774,
+          "tweet_count": 6299
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-18T07:43:17.000Z",
+        "description": "Hi I'm Tim—from China with love, chasing crazy adventures to brighten your day!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@MediaStorm_en",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@MediaStorm_en",
+                "start": 0,
+                "url": "https://t.co/7GZno7twaP"
+              }
+            ]
+          }
+        },
+        "id": "2034172652093583360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113197007217295440",
+        "name": "Tim Pan",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034172652093583360/1792387660",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112053036399112192/w4Gbwc4e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64996,
+          "following_count": 0,
+          "like_count": 0,
+          "listed_count": 77,
+          "media_count": 3,
+          "tweet_count": 3
+        },
+        "url": "https://t.co/7GZno7twaP",
+        "username": "mediastorm_en",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
